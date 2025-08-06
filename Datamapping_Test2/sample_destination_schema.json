@@ -1,0 +1,51 @@
+{
+  "users": {
+    "user_id": "int",
+    "first_name": "string",
+    "last_name": "string",
+    "email": "string",
+    "phone": "string",
+    "date_of_birth": "date",
+    "created_at": "datetime",
+    "updated_at": "datetime"
+  },
+  "contacts": {
+    "contact_id": "int",
+    "user_id": "int",
+    "contact_type": "string",
+    "contact_value": "string",
+    "is_primary": "boolean",
+    "created_at": "datetime"
+  },
+  "education": {
+    "education_id": "int",
+    "user_id": "int",
+    "degree": "string",
+    "major": "string",
+    "university": "string",
+    "graduation_year": "int",
+    "gpa": "float"
+  },
+  "employment": {
+    "employment_id": "int",
+    "user_id": "int",
+    "company_name": "string",
+    "position": "string",
+    "department": "string",
+    "start_date": "date",
+    "end_date": "date",
+    "salary": "float",
+    "is_current": "boolean"
+  },
+  "addresses": {
+    "address_id": "int",
+    "user_id": "int",
+    "address_type": "string",
+    "street_address": "string",
+    "city": "string",
+    "state": "string",
+    "postal_code": "string",
+    "country": "string",
+    "is_primary": "boolean"
+  }
+}

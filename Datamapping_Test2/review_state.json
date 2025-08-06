@@ -1,0 +1,489 @@
+{
+  "pending_reviews": [],
+  "approved_mappings": [
+    {
+      "source_columns": [
+        "Student ID Number *"
+      ],
+      "destination_table": "HL_ADM_STUDENTS",
+      "destination_columns": [
+        "HL_STUDENT_NUMBER"
+      ],
+      "column_mappings": {
+        "Student ID Number *": "HL_STUDENT_NUMBER"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Student ID Number *' is semantically similar to the destination column 'HL_STUDENT_NUMBER' in the HL_ADM_STUDENTS table. Both columns are intended to store unique identifiers for students. The data type compatibility is also appropriate, as both are expected to handle string values. The mapping is straightforward, and thus a high confidence score is assigned.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459076"
+    },
+    {
+      "source_columns": [
+        "First Name English *"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_EN_FIRST_NAME"
+      ],
+      "column_mappings": {
+        "First Name English *": "HL_EN_FIRST_NAME"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'First Name English *' directly corresponds to the destination column 'HL_EN_FIRST_NAME' in the 'HL_CORE_CONTACTS' table, which is specifically designed to store English first names. The data types are compatible as both are string types. The mapping is semantically clear, and the confidence score reflects the strong alignment between the source and destination columns.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459096"
+    },
+    {
+      "source_columns": [
+        "Middle Name English"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_EN_MIDDLE_NAME"
+      ],
+      "column_mappings": {
+        "Middle Name English": "HL_EN_MIDDLE_NAME"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Middle Name English' directly corresponds to the destination column 'HL_EN_MIDDLE_NAME' in the HL_CORE_CONTACTS table. Both columns are intended to store the middle name of a person in English, and the data types are compatible (string/nvarchar). This mapping is semantically clear, hence the high confidence score.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459100"
+    },
+    {
+      "source_columns": [
+        "Last Name English *"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_EN_LAST_NAME"
+      ],
+      "column_mappings": {
+        "Last Name English *": "HL_EN_LAST_NAME"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Last Name English *' directly corresponds to the destination column 'HL_EN_LAST_NAME' in the 'HL_CORE_CONTACTS' table, which is designed to store English names. The data types are compatible as both are string types. The mapping is semantically clear, and thus a high confidence score is assigned.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459102"
+    },
+    {
+      "source_columns": [
+        "Display Name English*"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_DISPLAY_NAME_EN"
+      ],
+      "column_mappings": {
+        "Display Name English*": "HL_DISPLAY_NAME_EN"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Display Name English*' directly corresponds to the destination column 'HL_DISPLAY_NAME_EN' in the HL_CORE_CONTACTS table. Both columns are intended to store the display name in English, making this a semantically and contextually appropriate mapping. The data types are compatible as both are strings (nvarchar). The confidence score is high due to the direct match in purpose and naming.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459105"
+    },
+    {
+      "source_columns": [
+        "First Name Arabic"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_AR_FIRST_NAME"
+      ],
+      "column_mappings": {
+        "First Name Arabic": "HL_AR_FIRST_NAME"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'First Name Arabic' directly corresponds to the destination column 'HL_AR_FIRST_NAME' in the 'HL_CORE_CONTACTS' table, which is specifically designed to store Arabic names. The data types are compatible as both are string types. The mapping is semantically clear, and the confidence is high due to the direct correspondence.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459108"
+    },
+    {
+      "source_columns": [
+        "Middle Name Arabic"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_AR_MIDDLE_NAME"
+      ],
+      "column_mappings": {
+        "Middle Name Arabic": "HL_AR_MIDDLE_NAME"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Middle Name Arabic' directly corresponds to the destination column 'HL_AR_MIDDLE_NAME' in the HL_CORE_CONTACTS table, which is designed to store Arabic names. The data types are compatible as both are strings (nvarchar). The high confidence score reflects the clear semantic match between the source and destination columns.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459110"
+    },
+    {
+      "source_columns": [
+        "Last Name Arabic"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_AR_LAST_NAME"
+      ],
+      "column_mappings": {
+        "Last Name Arabic": "HL_AR_LAST_NAME"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Last Name Arabic' directly corresponds to the destination column 'HL_AR_LAST_NAME' in the HL_CORE_CONTACTS table, which is designed to store Arabic names. The data types are compatible as both are strings. This mapping preserves the semantic meaning and context of the data.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459112"
+    },
+    {
+      "source_columns": [
+        "Display Name Arabic"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_DISPLAY_NAME_AR"
+      ],
+      "column_mappings": {
+        "Display Name Arabic": "HL_DISPLAY_NAME_AR"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Display Name Arabic' directly corresponds to the destination column 'HL_DISPLAY_NAME_AR' in the HL_CORE_CONTACTS table, which is designed to store display names in Arabic. The data types are compatible as both are strings (nvarchar). The high confidence score reflects the clear semantic match and data type compatibility.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459114"
+    },
+    {
+      "source_columns": [
+        "Date of Birth (yyyy-mm-dd) *"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_DATE_OF_BIRTH"
+      ],
+      "column_mappings": {
+        "Date of Birth (yyyy-mm-dd) *": "HL_DATE_OF_BIRTH"
+      },
+      "transform": null,
+      "confidence": 0.95,
+      "rationale": "The source column 'Date of Birth' directly maps to the destination column 'HL_DATE_OF_BIRTH' in the 'HL_CORE_CONTACTS' table. Both columns represent the same data type (date) and have the same semantic meaning, making this a clear and confident mapping.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459116"
+    },
+    {
+      "source_columns": [
+        "Gender (M/F)*"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_GENDER"
+      ],
+      "column_mappings": {
+        "Gender (M/F)*": "HL_GENDER"
+      },
+      "transform": "Map 'M' to 1 and 'F' to 2 for gender representation",
+      "confidence": 0.85,
+      "rationale": "The source column 'Gender (M/F)*' indicates gender as either 'M' or 'F', which can be mapped to the 'HL_GENDER' column in the 'HL_CORE_CONTACTS' table. The 'HL_GENDER' column is of type int (tinyint), which is compatible with the transformation needed to represent 'M' as 1 and 'F' as 2. This mapping is semantically appropriate as it relates to personal information.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459118"
+    },
+    {
+      "source_columns": [
+        "Nationality Code (ISO Alpha 2) *"
+      ],
+      "destination_table": "HL_CORE_PERSONAL_INFO",
+      "destination_columns": [
+        "HL_NATIONALITY_ID"
+      ],
+      "column_mappings": {
+        "Nationality Code (ISO Alpha 2) *": "HL_NATIONALITY_ID"
+      },
+      "transform": "The Nationality Code (ISO Alpha 2) will need to be mapped to the corresponding HL_NATIONALITY_ID in the HL_CORE_PERSONAL_INFO table, which may require a lookup table to convert the ISO code to the appropriate ID.",
+      "confidence": 0.85,
+      "rationale": "The source column 'Nationality Code (ISO Alpha 2)' represents a two-letter country code, which is semantically related to the 'HL_NATIONALITY_ID' in the HL_CORE_PERSONAL_INFO table. The mapping is appropriate as it captures the nationality of the individual. However, since HL_NATIONALITY_ID is an integer that likely references a separate table for country codes, a transformation is necessary to convert the ISO code to the corresponding ID, which affects the confidence score.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459120"
+    },
+    {
+      "source_columns": [
+        "Religion"
+      ],
+      "destination_table": "HL_CORE_PERSONAL_INFO",
+      "destination_columns": [
+        "HL_RELIGION_ID"
+      ],
+      "column_mappings": {
+        "Religion": "HL_RELIGION_ID"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Religion' semantically aligns with 'HL_RELIGION_ID' in the HL_CORE_PERSONAL_INFO table, which is intended to store religion-related information. The data type compatibility is also appropriate as both are expected to handle similar categorical data. The mapping is clear and direct, hence a high confidence score.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459122"
+    },
+    {
+      "source_columns": [
+        "Marital Status"
+      ],
+      "destination_table": "HL_CORE_PERSONAL_INFO",
+      "destination_columns": [
+        "HL_MARITAL_STATUS"
+      ],
+      "column_mappings": {
+        "Marital Status": "HL_MARITAL_STATUS"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Marital Status' directly corresponds to the destination column 'HL_MARITAL_STATUS' in the 'HL_CORE_PERSONAL_INFO' table. Both columns are semantically similar and the data type compatibility is appropriate, as 'HL_MARITAL_STATUS' is defined as an integer type, which can represent various marital status values. This mapping preserves the context of personal information, making it a suitable choice.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459124"
+    },
+    {
+      "source_columns": [
+        "Phone/Mobile Number"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_USER_ID_NUMBER"
+      ],
+      "column_mappings": {
+        "Phone/Mobile Number": "HL_USER_ID_NUMBER"
+      },
+      "transform": null,
+      "confidence": 0.85,
+      "rationale": "The source column 'Phone/Mobile Number' is semantically similar to the destination column 'HL_USER_ID_NUMBER' in the HL_CORE_CONTACTS table, which is intended to store contact information. Although 'HL_USER_ID_NUMBER' typically refers to a user ID number, it is reasonable to assume that it could also accommodate phone numbers, especially in a contact context. The mapping is supported by the data type compatibility (both are strings). However, since the destination column is primarily for user identification, the confidence score is slightly lower.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459127"
+    },
+    {
+      "source_columns": [
+        "MOB_COUNTRY"
+      ],
+      "destination_table": "HL_CORE_PERSONAL_INFO",
+      "destination_columns": [
+        "HL_COUNTRY_OF_RESIDENCY"
+      ],
+      "column_mappings": {
+        "MOB_COUNTRY": "HL_COUNTRY_OF_RESIDENCY"
+      },
+      "transform": null,
+      "confidence": 0.85,
+      "rationale": "The source column 'MOB_COUNTRY' likely represents the country of residence for a mobile user, which aligns with the destination column 'HL_COUNTRY_OF_RESIDENCY' in the 'HL_CORE_PERSONAL_INFO' table. Both columns are expected to store country identifiers, making them compatible in terms of data type and semantic meaning. The confidence score is set at 0.85 due to the assumption that 'MOB_COUNTRY' directly relates to residency, though it may not be explicitly stated.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459129"
+    },
+    {
+      "source_columns": [
+        "Username"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_USER_ID_NUMBER"
+      ],
+      "column_mappings": {
+        "Username": "HL_USER_ID_NUMBER"
+      },
+      "transform": null,
+      "confidence": 0.85,
+      "rationale": "The 'Username' from the source table can be mapped to 'HL_USER_ID_NUMBER' in the 'HL_CORE_CONTACTS' table as both represent unique identifiers for users. The data types are compatible (string to string), and the semantic meaning aligns since usernames are often used as identifiers in user-related tables. However, the mapping is not perfect as 'HL_USER_ID_NUMBER' may not directly represent a username in all contexts, hence a confidence score of 0.85.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459134"
+    },
+    {
+      "source_columns": [
+        "University Email"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_USER_ID_NUMBER"
+      ],
+      "column_mappings": {
+        "University Email": "HL_USER_ID_NUMBER"
+      },
+      "transform": null,
+      "confidence": 0.85,
+      "rationale": "The source column 'University Email' is semantically similar to 'HL_USER_ID_NUMBER' in the HL_CORE_CONTACTS table, which is intended to store user identification information. Both columns are expected to contain unique identifiers for users, although the source column specifically refers to an email address. The mapping is appropriate given that email addresses can serve as unique identifiers for users. The confidence score is set at 0.85 due to the semantic similarity, but it is slightly lower because the data types (email vs. string) may require validation to ensure compatibility.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459136"
+    },
+    {
+      "source_columns": [
+        "National ID Number"
+      ],
+      "destination_table": "HL_CORE_PERSONAL_INFO",
+      "destination_columns": [
+        "HL_NATIONAL_ID_NUMBER"
+      ],
+      "column_mappings": {
+        "National ID Number": "HL_NATIONAL_ID_NUMBER"
+      },
+      "transform": null,
+      "confidence": 0.95,
+      "rationale": "The source column 'National ID Number' directly corresponds to the destination column 'HL_NATIONAL_ID_NUMBER' in the 'HL_CORE_PERSONAL_INFO' table. Both columns are intended to store national identification numbers, and the data types are compatible (string/nvarchar). This mapping preserves the semantic meaning and is a clear match, hence the high confidence score.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459138"
+    },
+    {
+      "source_columns": [
+        "National ID Number Expiry Date (yyyy-mm-dd)"
+      ],
+      "destination_table": "HL_CORE_PERSONAL_INFO",
+      "destination_columns": [
+        "HL_NATIONAL_ID_NUMBER",
+        "HL_NATIONAL_ID_EXPIRY"
+      ],
+      "column_mappings": {
+        "National ID Number": "HL_NATIONAL_ID_NUMBER",
+        "Expiry Date": "HL_NATIONAL_ID_EXPIRY"
+      },
+      "transform": "The National ID Number is mapped directly to HL_NATIONAL_ID_NUMBER. The Expiry Date needs to be converted from string format (yyyy-mm-dd) to datetime format for HL_NATIONAL_ID_EXPIRY.",
+      "confidence": 0.9,
+      "rationale": "The source column 'National ID Number' directly corresponds to 'HL_NATIONAL_ID_NUMBER' in the destination table, which is also a string type. The 'Expiry Date' can be mapped to 'HL_NATIONAL_ID_EXPIRY', which is of datetime type. The transformation involves converting the string date format to a datetime format, which is a common requirement in data migrations. The high confidence score reflects the strong semantic and type compatibility between the source and destination columns.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459140"
+    },
+    {
+      "source_columns": [
+        "People of Determination (Y/N/U)"
+      ],
+      "destination_table": "HL_CORE_PERSONAL_INFO",
+      "destination_columns": [
+        "HL_STATUS"
+      ],
+      "column_mappings": {
+        "People of Determination (Y/N/U)": "HL_STATUS"
+      },
+      "transform": "Map 'Y' to true, 'N' to false, and 'U' to null.",
+      "confidence": 0.85,
+      "rationale": "The source column 'People of Determination (Y/N/U)' indicates whether a person is classified as a person of determination, which can be represented as a boolean value in the destination column 'HL_STATUS'. 'Y' corresponds to true, 'N' to false, and 'U' can be treated as an unknown or null value. The mapping is semantically appropriate, but the confidence is not higher than 0.85 due to the potential ambiguity in interpreting 'U'.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459141"
+    },
+    {
+      "source_columns": [
+        "Employment Status (Y/N/S)"
+      ],
+      "destination_table": "HL_CORE_EMPLOYMENT_INFO",
+      "destination_columns": [
+        "HL_STATUS"
+      ],
+      "column_mappings": {
+        "Employment Status (Y/N/S)": "HL_STATUS"
+      },
+      "transform": "Convert 'Y' to true, 'N' to false, and 'S' to null",
+      "confidence": 0.85,
+      "rationale": "The source column 'Employment Status' indicates whether an individual is employed (Y), not employed (N), or status is unknown (S). The destination column 'HL_STATUS' is a boolean that can represent employed as true and not employed as false. The unknown status can be represented as null. This mapping is semantically appropriate, and the data types are compatible.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459143"
+    },
+    {
+      "source_columns": [
+        "Admission Type *"
+      ],
+      "destination_table": "HL_ADM_APPLICATION_DETAILS",
+      "destination_columns": [
+        "HL_ADMISSION_TYPE"
+      ],
+      "column_mappings": {
+        "Admission Type *": "HL_ADMISSION_TYPE"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Admission Type *' is semantically similar to the destination column 'HL_ADMISSION_TYPE' in the HL_ADM_APPLICATION_DETAILS table. Both columns relate to the type of admission, making this a suitable mapping. The data types are compatible as both are expected to hold integer values, and the destination column is nullable, allowing for flexibility in data migration.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459145"
+    },
+    {
+      "source_columns": [
+        "Mode of Study"
+      ],
+      "destination_table": "HL_ADM_APPLICATION_DETAILS",
+      "destination_columns": [
+        "HL_STUDY_TYPE"
+      ],
+      "column_mappings": {
+        "Mode of Study": "HL_STUDY_TYPE"
+      },
+      "transform": "Map 'Mode of Study' values to corresponding integer values for HL_STUDY_TYPE",
+      "confidence": 0.85,
+      "rationale": "The 'Mode of Study' likely corresponds to the 'HL_STUDY_TYPE' column in the HL_ADM_APPLICATION_DETAILS table, which is an integer type. The mapping assumes that 'Mode of Study' can be represented as an integer value that aligns with the definitions used in the HL_ADM_APPLICATION_DETAILS table. The confidence is slightly lower due to the need for a transformation to convert the textual representation of study modes into their corresponding integer values.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459149"
+    },
+    {
+      "source_columns": [
+        "Advisor Number/Email"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_USER_ID_NUMBER"
+      ],
+      "column_mappings": {
+        "Advisor Number/Email": "HL_USER_ID_NUMBER"
+      },
+      "transform": "None",
+      "confidence": 0.85,
+      "rationale": "The source column 'Advisor Number/Email' likely represents a unique identifier for an advisor, which can be semantically mapped to 'HL_USER_ID_NUMBER' in the 'HL_CORE_CONTACTS' table. This column is designed to store user identification information, making it a suitable destination. However, since the source column could also represent an email address, there is some uncertainty in the mapping, hence a confidence score of 0.85.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459151"
+    },
+    {
+      "source_columns": [
+        "Study Type"
+      ],
+      "destination_table": "HL_ADM_APPLICATION_DETAILS",
+      "destination_columns": [
+        "HL_STUDY_TYPE"
+      ],
+      "column_mappings": {
+        "Study Type": "HL_STUDY_TYPE"
+      },
+      "transform": null,
+      "confidence": 0.9,
+      "rationale": "The source column 'Study Type' directly corresponds to the destination column 'HL_STUDY_TYPE' in the HL_ADM_APPLICATION_DETAILS table. Both columns are semantically similar, and the data type compatibility is maintained as both are expected to hold integer values (assuming 'Study Type' is represented as an integer in the source). The mapping is straightforward, hence a high confidence score.",
+      "review_status": "auto_approved",
+      "approved_at": "2025-08-06T20:13:17.459153"
+    }
+  ],
+  "rejected_mappings": [
+    {
+      "source_columns": [
+        "Personal Email"
+      ],
+      "destination_table": "HL_CORE_CONTACTS",
+      "destination_columns": [
+        "HL_WEBSITE"
+      ],
+      "column_mappings": {
+        "Personal Email": "HL_WEBSITE"
+      },
+      "transform": null,
+      "confidence": 0.7,
+      "rationale": "The source column 'Personal Email' is semantically similar to 'HL_WEBSITE' in the HL_CORE_CONTACTS table, as both represent contact information. However, 'HL_WEBSITE' is typically used for URLs, which may not directly correspond to email addresses. Therefore, while this mapping is the best fit available, the confidence is lower due to the potential mismatch in expected data types and usage.",
+      "review_status": "rejected",
+      "queued_at": "2025-08-06T20:13:17.459132",
+      "rejected_at": "2025-08-07T00:15:12.914354",
+      "rejected_by": "human_reviewer"
+    },
+    {
+      "source_columns": [
+        "Medium of Instruction"
+      ],
+      "destination_table": "HL_ADM_APPLICATION_DETAILS",
+      "destination_columns": [
+        "HL_ADMITTED_NOTES"
+      ],
+      "column_mappings": {
+        "Medium of Instruction": "HL_ADMITTED_NOTES"
+      },
+      "transform": "The 'Medium of Instruction' will be stored as a note in 'HL_ADMITTED_NOTES'. No specific transformation is needed, but it may require validation to ensure it fits within the max length of 500 characters.",
+      "confidence": 0.7,
+      "rationale": "The source column 'Medium of Instruction' does not have a direct match in the destination tables. However, it can be reasonably mapped to 'HL_ADMITTED_NOTES' in 'HL_ADM_APPLICATION_DETAILS' as a descriptive note about the applicant's medium of instruction. The confidence score is moderate due to the lack of a direct semantic match and the potential for data truncation.",
+      "review_status": "rejected",
+      "queued_at": "2025-08-06T20:13:17.459147",
+      "rejected_at": "2025-08-07T00:15:42.201029",
+      "rejected_by": "human_reviewer"
+    }
+  ]
+}
